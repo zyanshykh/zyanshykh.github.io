@@ -1,156 +1,19 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Zayan Sheikh | Frontend developer in Karachi</title>
-<meta name="description" content="Zayan Sheikh builds websites and web apps with Next.js and TypeScript, including online stores that take orders on WhatsApp.">
-<link rel="canonical" href="https://zyanshykh.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://zyanshykh.github.io/">
-<meta property="og:title" content="Zayan Sheikh | Frontend developer in Karachi">
-<meta property="og:description" content="Websites and web apps with Next.js and TypeScript.">
-<meta property="og:image" content="https://zyanshykh.github.io/icon-192.png">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zayan Sheikh | Websites for small businesses</title><meta name="description" content="Zayan Sheikh builds websites and web apps with Next.js and TypeScript, including online stores that take orders on WhatsApp.">
+<meta property="og:title" content="Zayan Sheikh | Websites for small businesses"><meta property="og:description" content="Zayan Sheikh builds websites and web apps with Next.js and TypeScript, including online stores that take orders on WhatsApp."><meta property="og:image" content="https://zyanshykh.github.io/icon-192.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f6f8f7;--panel:#ffffff;--fg:#0f241f;--muted:#4d625c;--line:#d3ddd9;--accent:#0b6e4f;--on-accent:#fff;--bubble:#dcf5cc;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1a17;--panel:#12261f;--fg:#e8f1ed;--muted:#9db5ac;--line:#25403a;--accent:#5fd3a2;--on-accent:#062016;--bubble:#17503b;color-scheme:dark;}}
-:root[data-theme="dark"]{--bg:#0b1a17;--panel:#12261f;--fg:#e8f1ed;--muted:#9db5ac;--line:#25403a;--accent:#5fd3a2;--on-accent:#062016;--bubble:#17503b;color-scheme:dark;}
-*{box-sizing:border-box}
-html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;padding:0 max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}
-.wrap{max-width:1040px;margin:0 auto}
-h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
-a{color:inherit;text-underline-offset:4px;text-decoration-color:var(--accent);text-decoration-thickness:2px}
-a:hover{color:var(--accent)}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 20px;padding:18px 0;border-bottom:1px solid var(--line);font-size:15px}
-.brand{font-weight:600;text-decoration:none}
-nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-nav a{text-decoration:none}
-.theme{font:inherit;color:var(--muted);background:none;border:1px solid var(--line);border-radius:6px;padding:3px 12px;cursor:pointer}
-.hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:center;padding:72px 0 80px}
-h1{font-size:clamp(40px,5.6vw,64px);font-weight:800}
-.lede{font-size:19px;color:var(--muted);max-width:32em;margin:20px 0 28px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:11px 20px;border:1.5px solid var(--fg);border-radius:8px;font-weight:600;text-decoration:none}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.btn.primary:hover{color:var(--on-accent);filter:brightness(1.1)}
-.note{font-size:15px;color:var(--muted);margin:22px 0 0}
-.demo{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
-.demo h2{font-size:21px}
-.demo .hint,.demo small{display:block;font-size:14px;color:var(--muted)}
-fieldset{border:0;margin:16px 0;padding:0}
-legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-fieldset label{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line);cursor:pointer;font-size:15.5px}
-fieldset label span:last-child{margin-left:auto;font-variant-numeric:tabular-nums;white-space:nowrap}
-input{accent-color:var(--accent)}
-.bubble{background:var(--bubble);border-radius:14px 14px 2px 14px;padding:12px 16px;margin:0 0 12px auto;max-width:92%;font-size:15px;min-height:76px}
-section{padding:56px 0;border-top:1px solid var(--line)}
-section>h2{font-size:clamp(28px,4vw,38px);margin-bottom:28px}
-.feature{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px 40px}
-h3{font-size:23px}
-.stack{font-size:14px;color:var(--muted);margin:8px 0 0}
-.feature p,.row p{margin:0 0 12px}
-.links{display:flex;gap:20px;flex-wrap:wrap;font-weight:600;font-size:15.5px}
-.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:12px 40px;padding:28px;border-bottom:1px solid var(--line)}
-.earlier{margin:22px 0 0;color:var(--muted);font-size:15.5px}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
-.cols h3{font-size:19px;margin-bottom:8px}
-.cols p{margin:0;color:var(--muted)}
-.prose{max-width:36em;margin:0 0 14px}
-.contact h2{margin-bottom:12px}
-footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--muted)}
-@media (max-width:760px){.hero{grid-template-columns:minmax(0,1fr);padding:44px 0 56px;gap:40px}.feature,.row,.cols{grid-template-columns:minmax(0,1fr)}.feature,.row{padding:22px 18px}}
-</style>
-</head>
-<body>
-<div class="wrap">
-<header class="top">
-<a class="brand" href="#">Zayan Sheikh</a>
-<nav aria-label="Main"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a><button class="theme" id="theme" type="button" aria-label="Switch colour theme">Theme</button></nav>
-</header>
-<main>
-<div class="hero">
-<div>
-<h1>I build websites that help small businesses take orders</h1>
-<p class="lede">I’m Zayan Sheikh, a frontend developer in Karachi. I work with Next.js, TypeScript and Tailwind CSS.</p>
-<div class="cta"><a class="btn primary" href="#work">See my work</a><a class="btn" href="https://www.linkedin.com/in/m-zayyan-sheikh-a19850266/" target="_blank" rel="noopener">Message me on LinkedIn</a></div>
-<p class="note">Available for freelance projects.</p>
-</div>
-<div class="demo">
-<h2>Try WhatsApp ordering</h2>
-<span class="hint">Pick an item and see the order message.</span>
-<fieldset><legend>Choose an item</legend>
-<label><input type="radio" name="item" value="Classic Black Burkha" data-price="4,500" checked><span>Classic Black Burkha</span><span>Rs 4,500</span></label>
-<label><input type="radio" name="item" value="Butterfly Abaya" data-price="5,200"><span>Butterfly Abaya</span><span>Rs 5,200</span></label>
-<label><input type="radio" name="item" value="Georgette Hijab" data-price="1,200"><span>Georgette Hijab</span><span>Rs 1,200</span></label>
-</fieldset>
-<p class="bubble" id="msg" aria-live="polite">Assalam o Alaikum! I want to order the Classic Black Burkha (Rs 4,500).</p>
-<small>A preview based on my First Impression store. Nothing is sent.</small>
-</div>
-</div>
-
-<section id="work">
-<h2>Selected work</h2>
-<article class="feature">
-<div><h3>First Impression</h3><p class="stack">Next.js, TypeScript, Tailwind CSS, Motion</p></div>
-<div><p>An online storefront for ladies’ burkhas, abayas and hijabs. Orders go through WhatsApp, which keeps buying simple for the customer and the seller.</p>
-<div class="links"><a href="https://first-impression-chi.vercel.app" target="_blank" rel="noopener">Visit the site</a><a href="https://github.com/zyanshykh/first-impression" target="_blank" rel="noopener">Read the code</a></div></div>
-</article>
-<article class="row">
-<div><h3>Food delivery interface</h3><p class="stack">Practice build modelled on Foodpanda</p></div>
-<div><p>An ordering interface for browsing food, made to practise the layouts a restaurant or delivery business needs.</p><div class="links"><a href="https://foodpanda-clone-boilerplate.vercel.app/" target="_blank" rel="noopener">Open the demo</a></div></div>
-</article>
-<article class="row">
-<div><h3>Multi-Agent AI Handbook</h3><p class="stack">Docusaurus, Mermaid</p></div>
-<div><p>A documentation site for learning multi-agent AI systems, with diagrams that show how the agents connect.</p><div class="links"><a href="https://github.com/zyanshykh/book" target="_blank" rel="noopener">Read the code</a></div></div>
-</article>
-<p class="earlier">Earlier practice: <a href="https://github.com/zyanshykh/july-tracker" target="_blank" rel="noopener">July Tracker</a> and <a href="https://github.com/zyanshykh/Milestone-1" target="_blank" rel="noopener">my first resume site</a>.</p>
-</section>
-
-<section id="skills">
-<h2>Skills</h2>
-<div class="cols">
-<div><h3>Main tools</h3><p>Next.js, TypeScript, Tailwind CSS</p></div>
-<div><h3>Foundations</h3><p>HTML, CSS, JavaScript, responsive layouts</p></div>
-<div><h3>Learning now</h3><p>Backend and middleware, Node.js, Python, multi-agent AI systems</p></div>
-</div>
-</section>
-
-<section id="about">
-<h2>About me</h2>
-<p class="prose">I started coding on my own and I learn by building real projects. My code and experiments are on <a href="https://github.com/zyanshykh" target="_blank" rel="noopener">GitHub</a>.</p>
-<p class="prose">I’m working towards my own startup, so I enjoy talking directly with business owners to understand what their product needs to do.</p>
-</section>
-
-<section id="contact" class="contact">
-<h2>Have a website to build?</h2>
-<p class="prose">Tell me what your business does and what you need. I’ll reply with how I would approach it and a realistic timeline.</p>
-<div class="cta"><a class="btn primary" href="https://www.linkedin.com/in/m-zayyan-sheikh-a19850266/" target="_blank" rel="noopener">Message me on LinkedIn</a></div>
-<p class="links" style="margin-top:24px"><a href="https://github.com/zyanshykh" target="_blank" rel="noopener">GitHub</a><a href="https://x.com/ShykhZyan57112" target="_blank" rel="noopener">X</a><a href="https://www.youtube.com/@Zyanshykh" target="_blank" rel="noopener">YouTube</a></p>
-</section>
-</main>
-<footer>Zayan Sheikh, Karachi, Pakistan. Last updated December 2026.</footer>
-</div>
-<script>
-(function(){
-var root=document.documentElement;
-try{var t=localStorage.getItem('theme');if(t)root.setAttribute('data-theme',t)}catch(e){}
-document.getElementById('theme').addEventListener('click',function(){
-var c=root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
-var n=c==='dark'?'light':'dark';root.setAttribute('data-theme',n);
-try{localStorage.setItem('theme',n)}catch(e){}
-});
-document.querySelectorAll('input[name=item]').forEach(function(i){i.addEventListener('change',function(){
-document.getElementById('msg').textContent='Assalam o Alaikum! I want to order the '+i.value+' (Rs '+i.dataset.price+').';
-})});
-})();
-</script>
-</body>
-</html>
+<link rel="stylesheet" href="style.css"></head><body><div class="wrap">
+<header class="top"><a class="brand" href="index.html">Zayan Sheikh</a><nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a><button class="theme" id="theme" type="button" aria-label="Switch colour theme">Theme</button></nav></header><main>
+<div class="hero"><div><h1>I build websites that help small businesses take orders</h1>
+<p class="lede">I'm Zayan Sheikh, a frontend developer in Karachi. I build online stores and business websites with Next.js, TypeScript and Tailwind CSS.</p>
+<div class="cta"><a class="btn primary" href="projects.html">See my projects</a><a class="btn" href="contact.html">Start a project</a></div></div>
+<div class="demo"><h3>Try WhatsApp ordering</h3><span class="hint">Pick an item and see the order message.</span>
+<fieldset><legend>Choose an item</legend><label><input type="radio" name="item" value="Classic Black Burkha" data-price="4,500" checked><span>Classic Black Burkha</span><span>Rs 4,500</span></label><label><input type="radio" name="item" value="Butterfly Abaya" data-price="5,200"><span>Butterfly Abaya</span><span>Rs 5,200</span></label><label><input type="radio" name="item" value="Georgette Hijab" data-price="1,200"><span>Georgette Hijab</span><span>Rs 1,200</span></label></fieldset>
+<p class="bubble" id="msg" aria-live="polite">Assalam o Alaikum! I want to order the Classic Black Burkha (Rs 4,500).</p><small>A preview based on my First Impression store. Nothing is sent.</small></div></div>
+<div class="stats"><div><b id="proj-count">0</b>projects built</div><div><b id="live-count">0</b>live websites</div><div><b>Karachi</b>based in Pakistan, available for freelance work</div></div>
+<section><h2>What I can build for you</h2><div class="grid3"><div class="card"><h3>Business websites</h3><p>A clear homepage, services, about and contact pages that work on every phone.</p></div><div class="card"><h3>Online stores</h3><p>Product catalogue with orders sent straight to WhatsApp, so customers need no account.</p></div><div class="card"><h3>Web apps</h3><p>Dashboards and tools with logins and saved data, built with Next.js and TypeScript.</p></div></div></section>
+<section><h2>Recent projects</h2><div class="grid3" id="featured-projects"></div><p style="margin-top:22px"><a href="projects.html">See all projects</a></p></section>
+<section><h2>Work with me</h2><p class="prose muted">Tell me about your business and what you need. I reply with how I would approach it and a realistic timeline.</p><a class="btn primary" href="contact.html">Contact me</a></section></main><footer><span>Zayan Sheikh, Karachi, Pakistan. Last updated December 2026.</span><nav aria-label="Footer"><a data-social="github" href="#">GitHub</a><a data-social="linkedin" href="#">LinkedIn</a><a data-social="youtube" href="#">YouTube</a></nav></footer></div><script src="site.js"></script></body></html>
