@@ -10,15 +10,13 @@ I build web apps with Next.js and TypeScript and I am working on AI-powered proj
 
 ## Selected projects
 
-- **Foodpanda Clone**: a food-delivery ordering interface. [Live demo](https://foodpanda-clone-boilerplate.vercel.app/)
-- **Next.js AI Dashboard**: Next.js, TypeScript and Tailwind CSS. [Source](https://github.com/zyanshykh/nextjs-ai-dashboard)
+- **First Impression**: burkha and abaya storefront with WhatsApp ordering. [Live site](https://first-impression-chi.vercel.app) | [Source](https://github.com/zyanshykh/first-impression)
+- **Food delivery interface**: practice build modelled on Foodpanda. [Live demo](https://foodpanda-clone-boilerplate.vercel.app/)
 - **Multi-Agent AI Handbook**: Docusaurus and Mermaid docs site. [Source](https://github.com/zyanshykh/book)
-- **July Tracker**: HTML, CSS and JavaScript. [Source](https://github.com/zyanshykh/july-tracker)
-- **Static Resume**: my first resume site. [Source](https://github.com/zyanshykh/Milestone-1)
 
 ## Skills
 
-Next.js, TypeScript, Tailwind CSS, HTML, CSS, JavaScript. Currently learning Python and multi-agent AI systems.
+Next.js, TypeScript, Tailwind CSS, HTML, CSS, JavaScript. Currently learning backend and middleware, Node.js, Python and multi-agent AI systems.
 
 ## About this repository
 
